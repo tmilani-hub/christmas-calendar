@@ -1,0 +1,225 @@
+@import url("https://fonts.googleapis.com/css2?family=Chango&display=swap");
+* {
+	padding: 0;
+	margin: 0;
+	font-family: "Chango", sans-serif;
+}
+
+h1 {
+	font-weight: 400;
+	font-size: 48px;
+	text-align: center;
+	color: #402909;
+}
+
+h2 {
+	font-weight: 400;
+	font-size: 72px;
+}
+
+body {
+	min-height: 100vh;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+section {
+	padding: 12px;
+	border-radius: 10px;
+	background-color: #39511a;
+	display: grid;
+	justify-content: space-between;
+	grid-template-areas:
+		"treize trois"
+		"huit six"
+		"vingtdeux dixneuf"
+		"dixsepte quinze"
+		"neuf onze"
+		"vingtquatre un"
+		"quatre dixhuit"
+		"sept douze"
+		"seize vingt"
+		"quatorze deux"
+		"vingtetun cinq"
+		"vingttrois dix";
+	gap: 10px;
+}
+
+button {
+	border: none;
+	border-radius: 10px;
+	padding: 10px;
+	background-color: black;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	transition: all 0.7s ease-in-out;
+}
+
+button:hover {
+	transform: scale(1.5) rotateY(180deg);
+	background: center / cover
+		url(asset/5bc0be3078fbd7fdf8362cc1f6bb9b313f35d049.png) no-repeat;
+	color: #baece7;
+}
+
+.un {
+	grid-area: un;
+}
+
+.deux {
+	grid-area: deux;
+}
+
+.trois {
+	grid-area: trois;
+}
+
+.quatre {
+	grid-area: quatre;
+}
+
+.cinq {
+	grid-area: cinq;
+}
+
+.six {
+	grid-area: six;
+}
+
+.sept {
+	grid-area: sept;
+}
+
+.huit {
+	grid-area: huit;
+}
+
+.neuf {
+	grid-area: neuf;
+}
+
+.dix {
+	grid-area: dix;
+}
+
+.onze {
+	grid-area: onze;
+}
+
+.douze {
+	grid-area: douze;
+}
+
+.treize {
+	grid-area: treize;
+}
+
+.quatorze {
+	grid-area: quatorze;
+}
+
+.quinze {
+	grid-area: quinze;
+}
+
+.seize {
+	grid-area: seize;
+}
+
+.dixsepte {
+	grid-area: dixsepte;
+}
+
+.dixhuit {
+	grid-area: dixhuit;
+}
+
+.dixneuf {
+	grid-area: dixneuf;
+}
+
+.vingt {
+	grid-area: vingt;
+}
+
+.vingtetun {
+	grid-area: vingtetun;
+}
+
+.vingtdeux {
+	grid-area: vingtdeux;
+}
+
+.vingttrois {
+	grid-area: vingttrois;
+}
+
+.vingtquatre {
+	grid-area: vingtquatre;
+}
+
+.blue {
+	background-color: #baece7;
+	color: #214441;
+}
+
+.red {
+	background-color: #f26046;
+	color: #ffffff;
+}
+
+.orange {
+	background-color: #ffc776;
+	color: #402909;
+}
+
+.violet {
+	background-color: #e5d3e4;
+	color: #4d254a;
+}
+
+svg {
+	display: none;
+}
+
+@media screen and (min-width: 720px) {
+	section {
+		grid-template-areas:
+			"treize trois trois"
+			"six vingtdeux dixneuf"
+			"dixsepte vingtdeux onze"
+			"vingtquatre vingtquatre dixhuit"
+			"vingtquatre vingtquatre quatorze"
+			"neuf deux vingt"
+			"cinq vingttrois un"
+			"cinq huit vingtetun"
+			"dix seize quinze"
+			"sept douze quatre";
+	}
+	svg {
+		display: block;
+	}
+}
+
+@media screen and (min-width: 1024px) {
+	section {
+		grid-template-areas:
+			"treize trois trois six"
+			"vingtdeux dixneuf dixsepte quinze"
+			"vingtdeux onze vingtquatre vingtquatre"
+			"quatre dixhuit vingtquatre vingtquatre"
+			"seize douze quatorze neuf"
+			"deux deux vingt cinq"
+			"vingttrois un sept cinq"
+			"huit un vingtetun dix";
+	}
+	svg {
+		display: block;
+	}
+}
